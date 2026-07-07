@@ -1,0 +1,38 @@
+body,
+h1,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 99vw;
+    height: 100vh;
+    background-image: url(./images/foto-portfolio.jpg);
+}
+
+.header__nav {
+    width: 600px;
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 45px;
+    padding-top: 20px;
+    color: white;
+    font-size: 25px; 
+}
+
+.header__title {
+    font-family: "Lobster Two", sans-serif;
+    font-size: 70px;
+    padding-top: 40px;
+    margin-left: 45px;
+}
+
+.header__subtitle {
+    font-family: "Lobster Two", sans-serif;
+    font-size: 100px;
+    margin-left: 145px;
+}
